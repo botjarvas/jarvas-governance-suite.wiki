@@ -1,4 +1,3 @@
-```markdown
 ### 📖 Getting Started
 * [[Home]]
 * [[Installation Guide]]
