@@ -1,17 +1,87 @@
-# Welcome to the Jarvas Wrapper Documentation 🛡️🤖
+# 🛡️ Jarvas Wrapper — The Ultimate Governance Framework
 
-The **Jarvas Wrapper** is a next-generation DevSecOps & Governance suite developed by **PixelX**. This Wiki serves as the official technical manual for our automation tools.
+Welcome to the official documentation for **Jarvas Wrapper v1.0.0**, an **AI‑ready governance ecosystem** designed by **PixelX** to transform infrastructure audits into a **streamlined, automated, and immutable** process.
 
-## 📖 Table of Contents
-* [[Installation Guide]] - Get Jarvas running in under 2 minutes.
-* [[The 24 Elite Skills]] - Detailed breakdown of all governance modules.
-* [[AI Interpretation Engine]] - How we use AI to analyze security evidence.
-* [[Compliance & Reporting]] - Generating audit-ready documents.
+---
 
-## 🚀 Quick Start
-To run a basic audit, execute:
-`./wrapper.sh --basic-scan`
+## 🌟 Why Jarvas Wrapper?
 
-## 💰 Get the Enterprise Version
-Gain access to the full private repository with all 24 skills and AI features.
-[Support on GitHub Sponsors](https://github.com/sponsors/botjarvas)
+In modern cloud and hybrid environments, **governance is often the bottleneck**.
+Jarvas removes this friction by delivering:
+
+- **Decoupled Control Plane**  
+  A centralised brain for audit orchestration and policy governance.
+
+- **Scale‑Ready Agents**  
+  Lightweight execution units designed for distributed and heterogeneous fleets.
+
+- **AI‑Driven Insights**  
+  Evolving from simple *Pass / Fail* checks to **contextual analysis and remediation guidance**.
+
+- **Zero‑Trust Evidence**  
+  Every execution produces a **timestamped, immutable audit trail**.
+
+---
+
+## 🧭 Documentation Map
+
+Navigate through the technical modules to master the Jarvas ecosystem.
+
+### 🚀 Getting Started
+- **Installation Guide**  
+  Deploy the Control / Agent stack in under 5 minutes.
+- **Architecture & Deployment**  
+  Deep dive into the Docker‑based orchestration model.
+- **CLI Reference & Arguments**  
+  Master command‑line execution and automation patterns.
+
+### 🧠 Core Framework
+- **The 8 Pillars of Excellence**  
+  Jarvas’ holistic governance model.
+- **The 24 Elite Skills**  
+  Catalogue of professional‑grade auditing modules.
+- **AI Integration Engine**  
+  How execution logs are transformed into actionable intelligence.
+
+### 🐚 Developer Hub
+- **Shell Development Guide**  
+  Best practices for extending the 96% Shell‑based core.
+- **Compliance Standards**  
+  Mapping Jarvas results to **ISO 27001**, **SOC 2**, and **GDPR**.
+
+---
+
+## 📊 The 8 Pillars of Modern Governance
+
+Jarvas Wrapper is structured around **eight governance pillars**, ensuring zero blind spots across infrastructure layers.
+
+| Pillar | Focus Area | Goal |
+|------|-----------|------|
+| **Cyber Security** | Hardening & Secret Scanning | Zero‑exposure surface |
+| **FinOps** | Resource & Cost Auditing | 0% waste policy |
+| **DevSecOps** | CI/CD Safety Gates | Secure‑by‑design pipelines |
+| **SRE** | Observability & Health | 99.99% reliability |
+| **Database** | Compliance & Integrity | Data protection & privacy |
+| **Network** | Connectivity & Firewall | Trusted path enforcement |
+| **IAM** | Identity & Access Management | Least‑privilege governance |
+| **Continuity** | Backup & Disaster Recovery | Guaranteed business uptime |
+
+---
+
+## 💎 Support the Evolution
+
+**Jarvas Wrapper** is a professional project maintained by **PixelX**.
+
+- The **core engine** is open‑source.
+- The **Enterprise Tier** unlocks:
+  - All **24 elite skills**
+  - Advanced **AI‑powered reporting**
+  - Enterprise governance features
+
+### 🔗 Official Links
+- **GitHub Sponsors:** Support ongoing development
+- **Official Website:** *PixelX — Jarvas Suite*
+
+---
+
+> **Jarvas Wrapper** — Developed with precision, built for governance at scale.
