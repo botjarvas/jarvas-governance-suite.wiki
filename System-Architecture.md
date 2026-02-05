@@ -1,5 +1,3 @@
-# 🏗️ System Architecture — Control & Agent Model
-
 The **Jarvas Wrapper** operates on a **decoupled Control Plane / Data Plane architecture**.
 This design enables **centralised governance** while allowing **distributed agents** to execute audits close to the target environments.
 
