@@ -1,61 +1,147 @@
+# ⌨️ CLI Reference & Arguments - Jarvas Wrapper
 
-⌨️ CLI Reference & Arguments
-============================
 
 The Jarvas Wrapper CLI is the primary interface for triggering audits and managing governance tasks. The main entry point for execution is `./tools/jarvas_lite_run.sh`.
 
-🛠️ Command Syntax
-------------------
 
-Bash
+## 🛠️ Command Syntax
+```bash
+./tools/jarvas_lite_run.sh [command] [options]
 
-    ./tools/jarvas_lite_run.sh [command] [options]
+
 
 🚩 Available Arguments
-----------------------
-
-Argument | Description | Required | Example -- | -- | -- | -- --action | Defines the skill or task to execute (e.g., secret\_scan). | Yes | --action audit\_ssh --run-id | Unique identifier for the audit session. Used for folder naming. | No | --run-id prod-web-01 --command | The specific script or binary to be wrapped and audited. | Yes | --command "skills/check\_firewall.sh" --ai-report | Triggers the AI Engine to interpret results after execution. | No | --ai-report --verbose | Enables detailed logging (STDOUT + File). | No | --verbose --config | Path to a specific configuration file for the run. | No | --config custom\_rules.json
-
-* * *
-
+ArgumentDescriptionRequiredExample--actionDefines the skill or task to execute (e.g., secret_scan).Yes--action audit_ssh--run-idUnique identifier for the audit session. Used for folder naming.No--run-id prod-web-01--commandThe specific script or binary to be wrapped and audited.Yes--command "skills/check_firewall.sh"--ai-reportTriggers the AI Engine to interpret results after execution.No--ai-report--verboseEnables detailed logging (STDOUT + File).No--verbose--configPath to a specific configuration file for the run.No--config custom_rules.json
 💡 Practical Examples
----------------------
-
-### 1\. Simple Security Scan
-
+1. Simple Security Scan
 Run a basic scan without a custom ID (it will auto-generate one):
-
 Bash
+Plain text
+ANTLR4
+Bash
+C
+C#
+CSS
+CoffeeScript
+CMake
+Dart
+Django
+Docker
+EJS
+Erlang
+Git
+Go
+GraphQL
+Groovy
+HTML
+Java
+JavaScript
+JSON
+JSX
+Kotlin
+LaTeX
+Less
+Lua
+Makefile
+Markdown
+MATLAB
+Markup
+Objective-C
+Perl
+PHP
+PowerShell
+.properties
+Protocol Buffers
+Python
+R
+Ruby
+Sass (Sass)
+Sass (Scss)
+Scheme
+SQL
+Shell
+Swift
+SVG
+TSX
+TypeScript
+WebAssembly
+YAML
+XML
 
-    ./tools/jarvas_lite_run.sh run --action secret_scan --command "./skills/security/secrets.sh"
+./tools/jarvas_lite_run.sh run --action secret_scan --command "./skills/security/secrets.sh"
 
-### 2\. Full Enterprise Audit with AI
 
+
+2. Full Enterprise Audit with AI
 Running a complex skill with AI interpretation for a compliance report:
-
 Bash
+Plain text
+ANTLR4
+Bash
+C
+C#
+CSS
+CoffeeScript
+CMake
+Dart
+Django
+Docker
+EJS
+Erlang
+Git
+Go
+GraphQL
+Groovy
+HTML
+Java
+JavaScript
+JSON
+JSX
+Kotlin
+LaTeX
+Less
+Lua
+Makefile
+Markdown
+MATLAB
+Markup
+Objective-C
+Perl
+PHP
+PowerShell
+.properties
+Protocol Buffers
+Python
+R
+Ruby
+Sass (Sass)
+Sass (Scss)
+Scheme
+SQL
+Shell
+Swift
+SVG
+TSX
+TypeScript
+WebAssembly
+YAML
+XML
 
-    ./tools/jarvas_lite_run.sh run \
-      --action finops_optimization \
-      --run-id monthly-finops-jan \
-      --command "./skills/finops/check_orphans.sh" \
-      --ai-report \
-      --verbose
+./tools/jarvas_lite_run.sh run \
+  --action finops_optimization \
+  --run-id monthly-finops-jan \
+  --command "./skills/finops/check_orphans.sh" \
+  --ai-report \
+  --verbose
 
-* * *
+
 
 🔄 Exit Codes & Automation
---------------------------
-
 Jarvas is designed to be integrated into CI/CD pipelines. It uses standard exit codes to signal status:
+0: Success. All compliance checks passed.
+1: General Failure. Script error or misconfiguration.
+2: Compliance Violation. The audit found security risks.
+127: Skill not found.
 
-*   **`0`**: **Success**. All compliance checks passed.
-    
-*   **`1`**: **General Failure**. Script error or misconfiguration.
-    
-*   **`2`**: **Compliance Violation**. The audit found security risks.
-    
-*   **`127`**: **Skill not found**.
-    
+Pro Tip: In a GitHub Action or Jenkins pipeline, use || exit 1 to stop the deployment if Jarvas returns Exit Code 2.
 
-> **Tip:** In a pipeline, you can use `|| exit 1` to stop the build if Jarvas detects a compliance violation (Exit Code 2).
