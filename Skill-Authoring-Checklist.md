@@ -1,5 +1,3 @@
-# ✅ Skill Authoring Checklist — Jarvas
-
 This checklist defines the **minimum technical and governance requirements** for authoring a Skill compatible with the **Jarvas Wrapper**.
 It should be used during **development, code review, and approval** phases.
 
