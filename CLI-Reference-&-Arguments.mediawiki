@@ -1,147 +1,73 @@
-# ⌨️ CLI Reference & Arguments - Jarvas Wrapper
+# ⌨️ CLI Reference & Arguments — Jarvas Wrapper
 
+O **Jarvas Wrapper CLI** é a interface principal para executar auditorias técnicas e tarefas de governação.
+O ponto de entrada para todas as execuções é:
 
-The Jarvas Wrapper CLI is the primary interface for triggering audits and managing governance tasks. The main entry point for execution is `./tools/jarvas_lite_run.sh`.
+```bash
+./tools/jarvas_lite_run.sh
+```
 
+---
 
-## 🛠️ Command Syntax
+## 🛠️ Sintaxe do Comando
+
 ```bash
 ./tools/jarvas_lite_run.sh [command] [options]
+```
 
+---
 
+## 🚩 Argumentos Disponíveis
 
-🚩 Available Arguments
-ArgumentDescriptionRequiredExample--actionDefines the skill or task to execute (e.g., secret_scan).Yes--action audit_ssh--run-idUnique identifier for the audit session. Used for folder naming.No--run-id prod-web-01--commandThe specific script or binary to be wrapped and audited.Yes--command "skills/check_firewall.sh"--ai-reportTriggers the AI Engine to interpret results after execution.No--ai-report--verboseEnables detailed logging (STDOUT + File).No--verbose--configPath to a specific configuration file for the run.No--config custom_rules.json
-💡 Practical Examples
-1. Simple Security Scan
-Run a basic scan without a custom ID (it will auto-generate one):
-Bash
-Plain text
-ANTLR4
-Bash
-C
-C#
-CSS
-CoffeeScript
-CMake
-Dart
-Django
-Docker
-EJS
-Erlang
-Git
-Go
-GraphQL
-Groovy
-HTML
-Java
-JavaScript
-JSON
-JSX
-Kotlin
-LaTeX
-Less
-Lua
-Makefile
-Markdown
-MATLAB
-Markup
-Objective-C
-Perl
-PHP
-PowerShell
-.properties
-Protocol Buffers
-Python
-R
-Ruby
-Sass (Sass)
-Sass (Scss)
-Scheme
-SQL
-Shell
-Swift
-SVG
-TSX
-TypeScript
-WebAssembly
-YAML
-XML
+| Argumento     | Descrição                                                                 | Obrigatório | Exemplo |
+|--------------|---------------------------------------------------------------------------|-------------|---------|
+| `--action`   | Define a skill ou tarefa a executar (ex: `secret_scan`).                  | Sim         | `--action audit_ssh` |
+| `--run-id`   | Identificador único da execução (usado para pastas e relatórios).         | Não         | `--run-id prod-web-01` |
+| `--command`  | Script ou binário a ser envolvido e auditado.                              | Sim         | `--command "./skills/check_firewall.sh"` |
+| `--ai-report`| Ativa o motor de IA para interpretação dos resultados.                    | Não         | `--ai-report` |
+| `--verbose`  | Ativa logging detalhado (STDOUT + ficheiro).                               | Não         | `--verbose` |
+| `--config`   | Caminho para ficheiro de configuração específico.                         | Não         | `--config custom_rules.json` |
 
-./tools/jarvas_lite_run.sh run --action secret_scan --command "./skills/security/secrets.sh"
+---
 
+## 💡 Exemplos Práticos
 
+### 1. Scan de Segurança Simples
 
-2. Full Enterprise Audit with AI
-Running a complex skill with AI interpretation for a compliance report:
-Bash
-Plain text
-ANTLR4
-Bash
-C
-C#
-CSS
-CoffeeScript
-CMake
-Dart
-Django
-Docker
-EJS
-Erlang
-Git
-Go
-GraphQL
-Groovy
-HTML
-Java
-JavaScript
-JSON
-JSX
-Kotlin
-LaTeX
-Less
-Lua
-Makefile
-Markdown
-MATLAB
-Markup
-Objective-C
-Perl
-PHP
-PowerShell
-.properties
-Protocol Buffers
-Python
-R
-Ruby
-Sass (Sass)
-Sass (Scss)
-Scheme
-SQL
-Shell
-Swift
-SVG
-TSX
-TypeScript
-WebAssembly
-YAML
-XML
+```bash
+./tools/jarvas_lite_run.sh run \
+  --action secret_scan \
+  --command "./skills/security/secrets.sh"
+```
 
+### 2. Auditoria Enterprise Completa com IA
+
+```bash
 ./tools/jarvas_lite_run.sh run \
   --action finops_optimization \
   --run-id monthly-finops-jan \
   --command "./skills/finops/check_orphans.sh" \
   --ai-report \
   --verbose
+```
 
+---
 
+## 🔄 Exit Codes & Automação
 
-🔄 Exit Codes & Automation
-Jarvas is designed to be integrated into CI/CD pipelines. It uses standard exit codes to signal status:
-0: Success. All compliance checks passed.
-1: General Failure. Script error or misconfiguration.
-2: Compliance Violation. The audit found security risks.
-127: Skill not found.
+| Código | Significado |
+|------:|-------------|
+| `0`   | Sucesso — todas as verificações passaram |
+| `1`   | Falha geral — erro de script ou configuração |
+| `2`   | Violação de compliance — riscos de segurança detetados |
+| `127` | Skill não encontrada |
 
-Pro Tip: In a GitHub Action or Jenkins pipeline, use || exit 1 to stop the deployment if Jarvas returns Exit Code 2.
+---
 
+### 💡 Pro Tip
+
+Em pipelines CI/CD (GitHub Actions, Jenkins):
+
+```bash
+./tools/jarvas_lite_run.sh run ... || exit 1
+```
