@@ -1,8 +1,12 @@
 # 🛡️ Jarvas Wrapper — The Ultimate Governance Framework
 
+https://github.com/user-attachments/assets/1870ecee-d1a5-4404-8410-78f40474ca17
+
 Welcome to the official documentation for **Jarvas Wrapper v1.0.0**, an **AI-ready governance ecosystem** designed by **PixelX** to transform infrastructure audits into a **streamlined, automated, and immutable** process.
 
 ---
+
+
 
 ## 🌟 Why Jarvas Wrapper?
 
