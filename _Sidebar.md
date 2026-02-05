@@ -1,11 +1,16 @@
 ### 📖 Getting Started
 * [[Home]]
-* [[Installation Guide]]
-* [[Architecture & Deployment]]
+* [[Installation & Quick Start Guide]]
+* [[System Architecture]]
 
-### ⌨️ Technical Manual
+### ⌨️ Technical Reference
 * [[CLI Reference & Arguments]]
+* [[The 8 Pillars of Excellence]]
 * [[The 24 Elite Skills]]
+
+### 🐚 Developer Hub
+* [[Shell Development Guide]]
+* [[Skill Authoring Checklist]]
 * [[AI Integration Engine]]
 
 ---
